@@ -1,0 +1,34 @@
+[
+	{
+		"id": "1",
+		"name": "Sirius",
+		"position": [1.5, 1.5, 1.5],
+		"constellation": "Canis Major",
+		"magnitude": -1.46,
+		"luminosity": 25.4
+	},
+	{
+		"id": "2",
+		"name": "Sirius 2",
+		"position": [1, 1, 1],
+		"constellation": "Canis Major",
+		"magnitude": -1.46,
+		"luminosity": 25.4
+	},
+	{
+		"id": "3",
+		"name": "Sirius 3",
+		"position": [3, 0, 4],
+		"constellation": "Canis Major",
+		"magnitude": -1.46,
+		"luminosity": 25.4
+	},
+	{
+		"id": "4",
+		"name": "Sirius 4",
+		"position": [-3, 4, 1],
+		"constellation": "Canis Major",
+		"magnitude": -1.46,
+		"luminosity": 25.4
+	}
+]

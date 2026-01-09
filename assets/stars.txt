@@ -1,0 +1,1 @@
+1|Sirius|1.5,1.5,1.5|Canis Major|-1.46|25.4|-|2|Sirius2|1,1,1|Canis Major|-1.46|25.4|-|3|Sirius3|3,0,4|Canis Major|-1.46|25.4|-|4|Sirius4|-3,4,1|Canis Major|-1.46|25.4
